@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QuizMaster – Interactive Online Quiz Platform</title>
+  <meta name="description" content="Test your knowledge across different categories with QuizMaster, a free interactive quiz platform." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="brand">
+      <span class="brand-mark">Q</span>
+      <span>QuizMaster</span>
+    </div>
+    <div class="nav-actions">
+      <a class="nav-link-btn" href="history.html">History</a>
+      <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle dark mode">🌙</button>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+
+    <section class="hero">
+      <span class="eyebrow">7 categories · 3 difficulty levels</span>
+      <h1>Test your knowledge across different categories.</h1>
+      <p>Pick a topic, set your difficulty, and see how many questions you can get right before the clock runs out.</p>
+    </section>
+
+    <section class="setup-card">
+      <form id="quizSetupForm">
+
+        <div class="field-group">
+          <label for="categorySelect">Category</label>
+          <div class="select-wrap">
+            <select id="categorySelect" name="category">
+              <option value="Any Category">Any Category</option>
+              <option value="General Knowledge">General Knowledge</option>
+              <option value="Science">Science</option>
+              <option value="History">History</option>
+              <option value="Geography">Geography</option>
+              <option value="Sports">Sports</option>
+              <option value="Entertainment">Entertainment</option>
+              <option value="Technology">Technology</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field-group">
+            <label for="difficultySelect">Difficulty</label>
+            <div class="select-wrap">
+              <select id="difficultySelect" name="difficulty">
+                <option value="easy">Easy</option>
+                <option value="medium" selected>Medium</option>
+                <option value="hard">Hard</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label for="amountSelect">Number of Questions</label>
+            <div class="select-wrap">
+              <select id="amountSelect" name="amount">
+                <option value="5">5 Questions</option>
+                <option value="10" selected>10 Questions</option>
+                <option value="15">15 Questions</option>
+                <option value="20">20 Questions</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">Start Quiz</button>
+      </form>
+    </section>
+
+    <section class="how-it-works">
+      <div class="how-card">
+        <div class="step-num">01</div>
+        <h3>Pick your setup</h3>
+        <p>Choose a category, difficulty, and how many questions you want to answer.</p>
+      </div>
+      <div class="how-card">
+        <div class="step-num">02</div>
+        <h3>Answer against the clock</h3>
+        <p>Each question has a timer. Pick an option before it runs out to lock in your answer.</p>
+      </div>
+      <div class="how-card">
+        <div class="step-num">03</div>
+        <h3>Review your results</h3>
+        <p>See your score, review every answer, and track your progress in Quiz History.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

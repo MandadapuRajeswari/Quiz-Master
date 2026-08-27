@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz – QuizMaster</title>
+  <meta name="description" content="Answer multiple-choice quiz questions against the clock." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="brand">
+      <span class="brand-mark">Q</span>
+      <span>QuizMaster</span>
+    </div>
+    <div class="nav-actions">
+      <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle dark mode">🌙</button>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+
+    <div class="quiz-topbar">
+      <span class="quiz-progress-label">Question <span id="currentQuestionNum">1</span> of <span id="totalQuestions">10</span></span>
+      <span class="score-pill">⭐ Score: <span id="scoreDisplay">0</span></span>
+    </div>
+
+    <div class="progress-bar-track">
+      <div class="progress-bar-fill" id="progressFill"></div>
+    </div>
+
+    <div id="loadingBanner" class="loading-banner hidden"></div>
+
+    <div class="quiz-card" id="quizCard">
+      <div class="timer-row">
+        <span class="timer-text" id="timerText">0:30</span>
+        <div class="timer-track">
+          <div class="timer-fill" id="timerFill"></div>
+        </div>
+      </div>
+
+      <h2 class="question-text" id="questionText">Loading question…</h2>
+
+      <div class="options-grid" id="optionsContainer"></div>
+
+      <button id="nextBtn" class="btn btn-primary hidden" type="button">Next Question</button>
+    </div>
+
+  </main>
+
+  <script src="js/app.js"></script>
+  <script src="js/questions.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>

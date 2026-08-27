@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz History – QuizMaster</title>
+  <meta name="description" content="Review your past QuizMaster attempts, saved locally in your browser." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="brand">
+      <span class="brand-mark">Q</span>
+      <span>QuizMaster</span>
+    </div>
+    <div class="nav-actions">
+      <a class="nav-link-btn" href="index.html">New Quiz</a>
+      <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle dark mode">🌙</button>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+
+    <section class="hero">
+      <span class="eyebrow">Saved on this device</span>
+      <h1>Quiz History</h1>
+      <p>Your past attempts, stored locally in your browser using LocalStorage. Most recent first.</p>
+    </section>
+
+    <div class="btn-row" style="margin-top: 20px;">
+      <button id="clearHistoryBtn" class="btn btn-secondary hidden" type="button">Clear History</button>
+    </div>
+
+    <section class="mt-24">
+      <div id="historyList"></div>
+
+      <div id="historyEmpty" class="empty-state hidden">
+        <div class="empty-icon">📭</div>
+        <p>No quiz attempts yet. Take a quiz and your results will show up here.</p>
+        <div class="btn-row" style="justify-content: center;">
+          <a href="index.html" class="btn btn-primary">Start a Quiz</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="js/app.js"></script>
+  <script src="js/history.js"></script>
+</body>
+</html>
